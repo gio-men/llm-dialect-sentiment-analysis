@@ -45,7 +45,7 @@ The experiment was conducted using:
 
 ## Dataset
 
-The experiment relies on the **DIATOPIT** corpus (Ramponi and Casula, 2023). **The dataset is NOT included in this repository.**
+The experiment relies on the **DIATOPIT** corpus, developed for research on Italian social media posts containing regional language variation (Ramponi and Casula, 2023) [1]. **The dataset is NOT included in this repository.**
 
 DIATOPIT is distributed under specific licensing conditions and therefore cannot be redistributed here.
 
@@ -163,3 +163,17 @@ Possible extensions include:
 * broader analyses of low-resource dialects in NLP.
 
 The experiments make use of the **DIATOPIT** corpus, created by its original authors, whose work is gratefully acknowledged.
+
+## Acknowledgements
+
+This project was developed as part of the Human Language Technologies course at the University of Trento.
+
+The author gratefully acknowledges Alan Ramponi and collaborators for making the DIATOPIT corpus available for research under its licensing terms.
+
+## References
+
+[1] Alan Ramponi and Camilla Casula. 2023.
+**DiatopIt: A Corpus of Social Media Posts for the Study of Diatopic Language Variation in Italy.**
+In *Proceedings of the Tenth Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial 2023)*, pages 187–199, Dubrovnik, Croatia. Association for Computational Linguistics.
+
+🔗 **ACL Anthology:** https://aclanthology.org/2023.vardial-1.19/
